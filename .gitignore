@@ -1,0 +1,27 @@
+﻿# Binaries & Dependencies
+*.dll
+node_modules/
+backend/target/
+frontend/dist/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs & Temp
+*.log
+backend/data/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Workspace & unnecessary docs/media
+AGENTS.md
+GEMINI.md
+*.docx
+~$*.docx
+*.pdf
+docx_content.txt
+/water.jpg
